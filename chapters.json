@@ -1,0 +1,112 @@
+[
+  {
+    "file": "README.md",
+    "title": "Error-Correcting Codes: Peterson and Weldon",
+    "part": "Start"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. Designing for noisy channels",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. Algebra as a language for code structure",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Linear codes as subspaces and cosets",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. Interpreting reliability bounds",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. Choosing among useful linear block codes",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Residue arithmetic for coding",
+    "part": "Foundations"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. Polynomials as clocked circuits",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch08.md",
+    "title": "08. Cyclic structure for block codes",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch09.md",
+    "title": "09. BCH root constraints and decoding limits",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Coding with local votes",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch11.md",
+    "title": "11. Cyclic redundancy for clustered faults",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch12.md",
+    "title": "12. Recovering block boundaries",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch13.md",
+    "title": "13. Correcting isolated faults in convolutional streams",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch14.md",
+    "title": "14. Streaming codes for bursts",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "ch15.md",
+    "title": "15. Coding arithmetic results",
+    "part": "Code construction and decoding"
+  },
+  {
+    "file": "chA.md",
+    "title": "Appendix A: Bounding binomial sums",
+    "part": "Appendices"
+  },
+  {
+    "file": "chB.md",
+    "title": "Appendix B: Entropy tables and units",
+    "part": "Appendices"
+  },
+  {
+    "file": "chC.md",
+    "title": "Appendix C: Irreducible polynomials as field representations",
+    "part": "Appendices"
+  },
+  {
+    "file": "chD.md",
+    "title": "Appendix D: Comparing short binary cyclic codes",
+    "part": "Appendices"
+  },
+  {
+    "file": "examples.md",
+    "title": "Widened arithmetic-code lab",
+    "part": "Lab and sources"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Edition and references",
+    "part": "Lab and sources"
+  }
+]

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="145" viewBox="0 0 670 145" role="img" aria-labelledby="t">
+<title id="t">Widened encoded addition flow</title>
+<rect width="670" height="145" rx="12" fill="#eef6fb"/>
+<g fill="#fff" stroke="#315f81" stroke-width="2">
+<rect x="18" y="28" width="168" height="51" rx="9"/><rect x="250" y="28" width="167" height="51" rx="9"/><rect x="481" y="28" width="172" height="51" rx="9"/>
+</g>
+<g text-anchor="middle" fill="#173347" font-family="system-ui,sans-serif" font-size="16">
+<text x="102" y="60">Encode each by 3×</text><text x="333" y="60">Add, no wrap</text><text x="567" y="60">Range and residue</text><text x="335" y="114">A passing result is legal, not necessarily the intended sum.</text>
+</g>
+<g stroke="#315f81" stroke-width="3" fill="none"><path d="M187 53h58m-10-8 10 8-10 8M418 53h58m-10-8 10 8-10 8"/></g>
+</svg>
